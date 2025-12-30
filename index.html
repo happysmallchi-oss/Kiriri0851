@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陳俊錡 | 急重症護理成長地圖</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root { --primary: #2c3e50; --accent: #e74c3c; --bg: #f4f7f6; --blue: #3498db; --green: #27ae60; --dark: #1a252f; }
+        body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0; background: var(--bg); color: #333; line-height: 1.6; }
+        header { background: linear-gradient(135deg, var(--dark), var(--primary)); color: white; padding: 2.5rem 1rem; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+        .container { display: flex; flex-wrap: wrap; max-width: 1200px; margin: 20px auto; gap: 20px; padding: 0 15px; }
+        .card { background: white; padding: 20px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 20px; }
+        h3 { color: var(--primary); border-bottom: 2px solid #f0f0f0; padding-bottom: 10px; margin-top: 0; display: flex; align-items: center; gap: 10px; }
+        .main-content { flex: 2; min-width: 350px; }
+        .sidebar { flex: 1; min-width: 320px; }
+        
+        /* 技能清單 */
+        .skill-list { list-style: none; padding: 0; }
+        .skill-item { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #f9f9f9; }
+        .status-tag { padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: bold; }
+        .done { background: #e8f5e9; color: #2e7d32; }
+        .learning { background: #fff3e0; color: #ef6c00; }
+        .pending { background: #f5f5f5; color: #9e9e9e; }
+
+        /* 時間軸 */
+        .timeline { border-left: 3px solid #e0e0e0; padding-left: 25px; list-style: none; margin: 20px 0; }
+        .timeline-item { position: relative; margin-bottom: 25px; }
+        .timeline-item::before { content: ""; position: absolute; left: -33px; top: 4px; width: 14px; height: 14px; background: white; border: 3px solid var(--blue); border-radius: 50%; }
+
+        /* 按鈕（你的指定連結都在這裡） */
+        .btn { display: inline-block; background: var(--accent); color: white; padding: 12px; text-decoration: none; border-radius: 8px; font-weight: bold; margin-top: 8px; width: 100%; text-align: center; box-sizing: border-box; transition: 0.3s; }
+        .btn:hover { background: #c0392b; transform: translateY(-2px); }
+        .btn-green { background: var(--green); }
+        .btn-blue { background: var(--blue); }
+
+        @media (max-width: 768px) { .container { flex-direction: column; } .main-content, .sidebar { flex: none; width: 100%; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>陳俊錡 | 急重症護理成長地圖</h1>
+    <p><i class="fas fa-stethoscope"></i> 從臨床紮根，向重症專家邁進</p>
+</header>
+
+<div class="container">
+    <div class="main-content">
+        <div class="card">
+            <h3><i class="fas fa-bullseye"></i> 專業學習目標</h3>
+            <ul class="skill-list">
+                <li class="skill-item"><span>基本 CPR 技巧與質量控制</span><span class="status-tag done">已掌握</span></li>
+                <li class="skill-item"><span>生命徵象變化觀察與回報</span><span class="status-tag done">已掌握</span></li>
+                <li class="skill-item"><span>初步與進階心電圖 (ECG) 判讀</span><span class="status-tag learning">學習中</span></li>
+                <li class="skill-item"><span>動脈血氣 (ABG) 基本判讀</span><span class="status-tag learning">學習中</span></li>
+                <li class="skill-item"><span>呼吸器基本參數理解</span><span class="status-tag pending">待啟動</span></li>
+                <li class="skill-item"><span>SBAR 臨床溝通格式運用</span><span class="status-tag learning">學習中</span></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3><i class="fas fa-map-marked-alt"></i> 職涯轉換四階段</h3>
+            <ul class="timeline">
+                <li class="timeline-item"><strong>階段一：臨床基礎期</strong><br><small>鞏固身體評估能力與熟悉病房常規處置。</small></li>
+                <li class="timeline-item"><strong>階段二：證照學科期</strong><br><small>考取 ACLS/ETTC，建立急救體系邏輯。</small></li>
+                <li class="timeline-item"><strong>階段三：重症實戰期</strong><br><small>轉調 ICU/ER，掌握呼吸器及血液動力學監測。</small></li>
+                <li class="timeline-item"><strong>階段四：專業鑑定期</strong><br><small>挑戰 BCCRN 鑑定，邁向專科資深護理師。</small></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="sidebar">
+        <div class="card">
+            <h3><i class="fas fa-link"></i> 指定培訓連結庫</h3>
+            
+            <div style="margin-bottom: 20px;">
+                <strong>1. ACLS 課程報名 (重症醫學會)</strong>
+                <a href="https://www.seccm.org.tw/news/acls_class.asp" target="_blank" class="btn">前往課表網頁</a>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <strong>2. 基礎急重症護理訓練 (學會版)</strong>
+                <a href="https://www.taccn.org.tw/news/detail/9" target="_blank" class="btn btn-green">前往報名詳情</a>
+            </div>
+
+            <div style="margin-bottom: 10px;">
+                <strong>3. 國北護培訓課程 (推廣教育)</strong>
+                <a href="https://extensionedu.ntunhs.edu.tw/p/406-1018-1560,r429.php?Lang=zh-tw" target="_blank" class="btn btn-blue">前往國北護官網</a>
+            </div>
+        </div>
+
+        <div class="card" style="background: #eef9ff;">
+            <h3><i class="fas fa-comment-medical"></i> SBAR 回報提醒</h3>
+            <p style="font-size: 0.9rem;">
+                <strong>S:</strong> Situation (發生什麼事)<br>
+                <strong>B:</strong> Background (背景資料)<br>
+                <strong>A:</strong> Assessment (我的評估)<br>
+                <strong>R:</strong> Recommendation (我的建議)
+            </p>
+        </div>
+    </div>
+</div>
+
+<footer style="text-align: center; padding: 25px; color: #7f8c8d; font-size: 0.8rem;">
+    &copy; 2025 陳俊錡 - 護理專業成長紀錄 | 守護生命 ‧ 專業精進
+</footer>
+
+</body>
+</html>
